@@ -1,0 +1,9 @@
+out/
+.idea/
+output/
+.gradle/
+build/
+*.class
+*.iml
+SHIFT_Java_Test_Task_f8f56f0c1e.pdf
+src/META-INF/
